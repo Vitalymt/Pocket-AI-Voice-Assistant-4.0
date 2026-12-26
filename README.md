@@ -102,13 +102,9 @@ Boot → downloads ota.json → compares version → if newer → updates
 
 ## Gallery
 
-![BIPS v4 three views](assets/bips-v4-3up.jpg)
+![BIPS v4 map](assets/bips-v4-map.jpg)
 
-*Color screen with a face, three buttons on top: volume, talk, volume*
-
-![BIPS v4 render](assets/bips-v4-render.png)
-
-*43x43mm body in any color — a slim 15 mm version is available*
+*What's where: three buttons on top, power switch and Type-C on the side*
 
 ## Generations
 
