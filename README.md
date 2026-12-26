@@ -16,8 +16,6 @@ The case comes in any color — 40+ ready on the shelf, or whatever fits the
 person. There is a slim version too: 15 mm thin. Small enough to disappear on a
 desk.
 
-![BIPS v4](assets/bips-v4.jpg)
-
 ---
 
 ## What's New in 4.0
@@ -101,8 +99,6 @@ Boot → downloads ota.json → compares version → if newer → updates
 ```
 
 ## Gallery
-
-![BIPS v4 map](assets/bips-v4-map.jpg)
 
 *What's where: three buttons on top, power switch and Type-C on the side*
 
