@@ -7,7 +7,7 @@ Press the button and speak: it answers with a voice, thinks with free AI models,
 remembers what you tell it, and shows its mood on a color screen. Put it on
 your desk and watch colleagues stop by, touch it, ask questions, and smile.
 
-No subscriptions. No token limits. No "upgrade to premium" popups. Connects to
+No subscription needed. No "upgrade to premium" popups. Connects to
 Wi-Fi once and forgets about it. Remembers up to 10 networks, so you can take
 it outside on a mobile hotspot. Choose a voice, set a personality — make it
 yours.
@@ -82,6 +82,9 @@ VOL+ → GPIO40
 VOL- → GPIO39
 
 LED: GPIO46
+
+Free expansion pins:
+GPIO11, GPIO12, GPIO17 (relay LED), GPIO18, 5V, GND
 ```
 
 ## Firmware
