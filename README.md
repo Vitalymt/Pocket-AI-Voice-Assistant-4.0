@@ -100,7 +100,17 @@ Boot → downloads ota.json → compares version → if newer → updates
 
 ## Gallery
 
+<img src="assets/bips-v4.jpg" width="100%"/>
+
+*The face shows mood, time, Wi-Fi and battery at a glance*
+
+<img src="assets/bips-v4-map.jpg" width="100%"/>
+
 *What's where: three buttons on top, power switch and Type-C on the side*
+
+<img src="assets/bips-v4-gallery-2.jpg" width="49%"/> <img src="assets/bips-v4-gallery-3.jpg" width="49%"/>
+
+*Other colors on the shelf — 40+ ready, custom on request*
 
 ## Generations
 
